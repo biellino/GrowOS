@@ -1,0 +1,4 @@
+# _site-publico guarda copia byte a byte do que esta em producao na VPS.
+# Sem isto o git converteria LF em CRLF no checkout e o arquivo deixaria
+# de ser identico ao que o nginx serve.
+_site-publico/** -text
